@@ -1,0 +1,14 @@
+C:\Users\Hp 245 G8\Desktop\Grafos\ComparacionOrdenamiento\bin\Debug\net10.0\ComparacionOrdenamiento.exe
+C:\Users\Hp 245 G8\Desktop\Grafos\ComparacionOrdenamiento\bin\Debug\net10.0\ComparacionOrdenamiento.deps.json
+C:\Users\Hp 245 G8\Desktop\Grafos\ComparacionOrdenamiento\bin\Debug\net10.0\ComparacionOrdenamiento.runtimeconfig.json
+C:\Users\Hp 245 G8\Desktop\Grafos\ComparacionOrdenamiento\bin\Debug\net10.0\ComparacionOrdenamiento.dll
+C:\Users\Hp 245 G8\Desktop\Grafos\ComparacionOrdenamiento\bin\Debug\net10.0\ComparacionOrdenamiento.pdb
+C:\Users\Hp 245 G8\Desktop\Grafos\ComparacionOrdenamiento\obj\Debug\net10.0\ComparacionOrdenamiento.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Hp 245 G8\Desktop\Grafos\ComparacionOrdenamiento\obj\Debug\net10.0\ComparacionOrdenamiento.AssemblyInfoInputs.cache
+C:\Users\Hp 245 G8\Desktop\Grafos\ComparacionOrdenamiento\obj\Debug\net10.0\ComparacionOrdenamiento.AssemblyInfo.cs
+C:\Users\Hp 245 G8\Desktop\Grafos\ComparacionOrdenamiento\obj\Debug\net10.0\ComparacionOrdenamiento.csproj.CoreCompileInputs.cache
+C:\Users\Hp 245 G8\Desktop\Grafos\ComparacionOrdenamiento\obj\Debug\net10.0\ComparacionOrdenamiento.dll
+C:\Users\Hp 245 G8\Desktop\Grafos\ComparacionOrdenamiento\obj\Debug\net10.0\refint\ComparacionOrdenamiento.dll
+C:\Users\Hp 245 G8\Desktop\Grafos\ComparacionOrdenamiento\obj\Debug\net10.0\ComparacionOrdenamiento.pdb
+C:\Users\Hp 245 G8\Desktop\Grafos\ComparacionOrdenamiento\obj\Debug\net10.0\ComparacionOrdenamiento.genruntimeconfig.cache
+C:\Users\Hp 245 G8\Desktop\Grafos\ComparacionOrdenamiento\obj\Debug\net10.0\ref\ComparacionOrdenamiento.dll
